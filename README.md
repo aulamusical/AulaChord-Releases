@@ -1,133 +1,61 @@
-# 🎹 AulaChord v5.2.1: Armonía en Tiempo Real
+# 🎹 AulaChord
 
-> **Entiende lo que tocas, mientras lo tocas.**
+**Entiende lo que tocas, mientras lo tocas.**
 
-AulaChord es tu validador armónico personal. Deja de adivinar y empieza a ver la lógica detrás de cada acorde, enlace y escala, directamente en tu pantalla.
+AulaChord es un programa de escritorio para Windows y macOS: escribes o tocas acordes y ves al instante su análisis armónico, sus errores de conducción de voces y cómo mejorarlos, sincronizado en pentagrama, piano y guitarra. Lo creó Luis Carlos Moreno, docente de música, a partir de lo que necesitaba en el aula.
 
----
+## 📥 Descargar la versión más reciente
 
-## 🚀 ¿Qué es AulaChord?
+👉 **[Ir a la última versión de AulaChord](https://github.com/aulamusical/AulaChord-Releases/releases/latest)**
 
-AulaChord no es un DAW, ni un editor de partituras tradicional. Es un **laboratorio de armonía visual** diseñado para músicos que necesitan ver, aprender o enseñar la estructura profunda del enlace armónico mientras ingresan las notas.
+En esa página, baja hasta **Assets** y elige el archivo de tu equipo:
 
-### Diseñado para resolver los desafíos reales de la armonía
+| Tu equipo | Archivo que termina en |
+|---|---|
+| Windows 10 (1809 o superior) y 11, de 64 bits | `windows-x64.exe` |
+| Mac con chip Apple (M1 o posterior) | `macos-arm64.dmg` |
+| Mac con procesador Intel | `macos-x86_64.dmg` |
 
-#### 🚨 El Tutor Armónico
-* **El desafío:** Escribir o tocar enlaces de acordes sin estar seguro de si hay quintas paralelas, errores de duplicación o cruces de voces.
-* **La solución:** AulaChord detecta instantáneamente cualquier falta en la conducción de voces. El **Modo Tutor** sugiere caminos armónicos creativos y, si tienes el cifrado pero no sabes cómo tocarlo, genera automáticamente **voicings inteligentes** para piano y guitarra.
+¿No sabes qué Mac tienes? Menú Apple → Acerca de este Mac. Si dice «Chip Apple M…», descarga `arm64`; si dice «Procesador Intel», descarga `x86_64`.
 
-#### 🎼 Análisis y Gravedad Tonal
-* **El desafío:** Detener el flujo creativo para analizar la función de un acorde, sus tensiones disponibles o la escala correcta.
-* **La solución:** El **Motor Harmonia** identifica el cifrado funcional (americano y romano) en 7 modos distintos (Tonal, Dórico, Mixolidio, etc.). Además, el pentagrama colorea las notas según su **Gravedad Tonal** y te permite aislar visualmente los **Shell Voicings** (el esqueleto del acorde) al estilo Berklee. Mantén tu mente en la música, no en el cálculo.
+En Windows puede aparecer un aviso azul de SmartScreen al abrir el instalador: haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 
-#### 🎸 Pensado para guitarristas (Lógica Real)
-* **El desafío:** Software que solo piensa en piano, ignorando la física del diapasón.
-* **La solución:** Visualización nativa del mástil que entiende posiciones reales, saltos de cuerda y limitaciones ergonómicas. Sin traducción mental.
+## 🧭 Primeros pasos
 
----
+- **[Centro de usuarios](https://aulamusical.com/aulachord-info/):** el tutorial por capítulos, el manual, tu licencia y el soporte, en un solo lugar.
+- **[Haz que suene](https://aulamusical.com/conectar-librerias-de-sonidos-con-aulachord/):** AulaChord no trae sonidos propios; esta guía lo conecta a tu piano digital, a tu DAW o a una librería gratuita.
+- **[Manual de usuario](https://aulamusical.com/aulachord-manual-usuario/)**
+- **[¿Algo no funciona? Escríbenos por el formulario de soporte](https://forms.gle/WxK2oSKN91cAy1zV8)**
 
-## ⚡ Flujo de Trabajo Simplificado
+## 🎼 Qué hace
 
-Trabaja desde cualquier parte, con lo que tengas a mano:
+- **Valida la conducción de voces:** marca quintas y octavas paralelas, voces cruzadas y choques mientras escribes.
+- **Tutor Armónico (Ctrl+T):** propone versiones mejoradas de un enlace, de la más sencilla a la más elaborada.
+- **Análisis por contexto:** cifrado americano y romano a la vez, con dominantes secundarias, modulaciones y modos.
+- **Piano y guitarra sincronizados:** en la guitarra, solo posiciones que se pueden tocar.
+- **Pega un cifrado de internet** y obtén la partitura con sus voces.
+- **Exporta MusicXML** a MuseScore, Sibelius, Dorico o Finale.
+- **Toca con un teclado MIDI o con el teclado del computador.**
 
-* **💻 Teclado QWERTY de 3 Filas:** ¿Sin controlador MIDI? Convierte el teclado de tu laptop en un instrumento polifónico con control enarmónico total (decide tú mismo si tocas un Do# o un Reb).
-* **📋 Pegado Inteligente (Smart Paste):** Copia cifrados y letras de canciones de la web; AulaChord filtra el texto, extrae los acordes y los convierte en partitura con voicings instantáneamente.
-* **🤖 Puente Profesional de IA:** No solo pegas respuestas. AulaChord genera los "prompts" técnicos perfectos incluyendo tu contexto musical para enviarlos a ChatGPT, Gemini o Claude, y luego convierte sus respuestas JSON en partituras reales guardando las explicaciones didácticas en tu archivo.
-* **📤 Exportación MusicXML 4.0:** AulaChord es tu bloc de notas armónico; cuando la arquitectura de tu arreglo esté lista y validada, expórtalo a MuseScore, Sibelius, Finale, Dorico o tu DAW favorito sin perder la estructura.
+<img width="709" height="640" alt="El Tutor señala octavas paralelas en rojo" src="https://github.com/user-attachments/assets/8c97f609-0199-4b8b-b3ac-5db2dcfa9d3a" />
 
----
+<img width="1237" height="1471" alt="Diapasón de guitarra sincronizado con el pentagrama" src="https://github.com/user-attachments/assets/67d5c290-6da1-48d3-9705-c024307454e2" />
 
-## ⚔️ ¿Por qué AulaChord es diferente?
+## 💻 Requisitos
 
-No competimos por precio, sino por **especialización pedagógica real**.
+| Sistema | Versiones |
+|---|---|
+| Windows | Windows 10 (1809 o superior) y 11, de 64 bits |
+| macOS | macOS 12 Monterey a macOS 27 Golden Gate, con Apple Silicon o Intel |
 
-| Capacidad de Análisis | **AulaChord** | Chordy App | Midiculous | Hooktheory | Chordify |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Reconocimiento en Tiempo Real** | ✅ | ✅ | ✅ | Parcial | ✅ (Audio) |
-| **Escritura en Pentagrama Live** | ✅ | — | — | Parcial | — |
-| **Análisis Funcional Automático** | ✅ | — | — | ✅ | — |
-| **Validación de Conducción de Voces** | **✅ ÚNICO** | — | — | — | — |
-| **Modo Vista en Vivo (Docencia)** | ✅ | ✅ | ✅ | — | — |
-| **Lógica de Guitarra Real** | **✅ ÚNICO** | — | — | — | — |
-| **Exportación MusicXML (a tu DAW)** | ✅ | — | — | ✅ | — |
-| **Entrada QWERTY Polifónica** | ✅ | — | — | ✅ | — |
-| **Independencia Total (Offline)** | ✅ | — | ✅ | — | — |
+## 🔐 Licencia
 
-> **💡 Lo exclusivo:** Validación de Conducción de Voces (quintas/octavas paralelas), Tutor Armónico, Aislamiento de Shell Voicings y Lógica de Guitarra Real.
+AulaChord es software comercial de **pago único**, sin suscripción. El instalador es público; para usarlo necesitas una clave de licencia, que llega a tu correo al comprar. Funciona sin internet en el día a día: solo se conecta de vez en cuando para confirmar tu licencia.
 
----
-
-## 📸 Galería de Capacidades
-
-### 🚨 Detección de errores en tiempo real
-<img width="709" height="640" alt="infraccion_quintas-6" src="https://github.com/user-attachments/assets/8c97f609-0199-4b8b-b3ac-5db2dcfa9d3a" />
-
-*El Tutor señalando una infracción de octavas paralelas en rojo con líneas de conducción activas.*
-
-### 🌑 Modo Oscuro y Guitarra
-<img width="1237" height="1471" alt="diapason_guitarra-6" src="https://github.com/user-attachments/assets/67d5c290-6da1-48d3-9705-c024307454e2" />
-
-*Visualización del diapasón con lógica ergonómica real y sistema CAGED.*
+👉 **[Conoce AulaChord y adquiere tu licencia](https://aulamusical.com/aulachord/)**
 
 ---
 
-## 📥 Descarga y Licencia
+Desarrollado por **Luis Carlos Moreno Cardona**, docente de música con una comunidad de más de 65.000 seguidores en redes. Magíster en Artes Digitales (ITM) y Licenciado en Educación Musical (Universidad de Antioquia). [Más sobre el autor](https://aulamusical.com/about/).
 
-AulaChord v5.2.1 está disponible. Hemos pulido los detalles técnicos para ofrecerte la experiencia más estable posible tanto en Windows como en macOS.
-
-👉[**Ir a la sección Releases para descargar la última versión**](https://github.com/aulamusical/AulaChord-Releases/releases)
-
-### 📚 Aprende la teoría antes de tocar
-Mientras descargas, puedes leer nuestro manual. No es solo una guía de usuario, es un **documento técnico-pedagógico** sobre armonía moderna, reglas de conducción de voces y análisis funcional.
-
-[📖 Leer el Manual Oficial](https://aulamusical.com/AulaChord) 
-
----
-
-## 💻 Requisitos del Sistema
-
-Para garantizar el rendimiento en tiempo real y la precisión gráfica, AulaChord utiliza tecnologías modernas. Asegúrate de que tu equipo cumpla con lo siguiente:
-
-| Sistema Operativo | Versión Mínima Soportada |
-| :--- | :--- |
-| **Windows** | Windows 10 (64-bit, v1809+) o Windows 11 |
-| **macOS** | macOS 12 (Monterey) o superior |
-
-> **Nota para usuarios de Mac:** AulaChord es compatible nativamente tanto con procesadores Intel como con Apple Silicon (M1/M2/M3).
-
----
-
-## 🔐 Licencia y Activación
-
-AulaChord es un software comercial de **Licencia Perpetua** (Pago Único).
-
-* **Sin suscripciones:** Compras una vez, es tuyo para siempre.
-* **Descarga Gratuita:** El instalador es público, pero requiere una clave de licencia válida para activar todas las funciones de guardado y exportación.
-* **Soporte y Actualizaciones:** Todas las actualizaciones dentro de la versión 5.x están incluidas sin coste adicional.
-
-👉 **[Adquirir Licencia Oficial ($39 USD)](https://aulamusical.com/Aulachord)**
-
----
-
-## 🎯 Detrás del Código: Pedagogía Convertida en Algoritmo
-
-AulaChord nace en el aula de clase, no en una sala de juntas. Es la respuesta a **38 años** de experiencia en arreglos, transcripciones y enseñanza académica en la Universidad de Antioquia.
-
-**Filosofía Técnica:**
-* ✅ **Certeza matemática:** Resultados deterministas basados en teoría musical pura (Berklee, Piston, Levine).
-* ✅ **Sin "Cajas Negras":** No usamos redes neuronales opacas que "adivinan". AulaChord calcula con lógica transparente, verificable y reproducible.
-* ✅ **Sistema de Colores Pedagógicos (Gravedad Tonal):**
-    * ⚪ **Blanco:** Masa Estructural (el núcleo del acorde).
-    * 🟢 **Verde:** Gravedad Tonal (notas con atracción hacia una resolución).
-    * 🟡 **Amarillo:** Reglas de disposición (avisos suaves para mejorar la simetría).
-    * 🟠 **Ámbar:** Fricción (Avoid notes que rozan la estructura).
-    * 🔴 **Rojo:** Infracción académica (Paralelismos estrictos prohibidos).
-
-**Desarrollado por:**
-**Luis Carlos Moreno Cardona**
-* Magíster en Artes Digitales (ITM) & Licenciado en Educación Musical (UdeA).
-* Docente de Tecnologías Musicales (Universidad de Antioquia).
-* Líder de proyectos en "Artes para la Paz".
-
----
-*© 2026 AulaMusical. Todos los derechos reservados.*
+© 2026 AulaMusical. Todos los derechos reservados.
