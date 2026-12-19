@@ -5,7 +5,7 @@
 AulaChord es un programa de escritorio para Windows y macOS: escribes o tocas acordes y ves al instante su análisis armónico, sus errores de conducción de voces y cómo mejorarlos, sincronizado en pentagrama, piano y guitarra. Lo creó Luis Carlos Moreno, docente de música, a partir de lo que necesitaba en el aula.
 
 <p align="center">
-  <img width="560" alt="El Tutor señala octavas paralelas en rojo" src="https://github.com/user-attachments/assets/8c97f609-0199-4b8b-b3ac-5db2dcfa9d3a" />
+  <img width="460" alt="El Tutor señala octavas paralelas en rojo" src="https://github.com/user-attachments/assets/8c97f609-0199-4b8b-b3ac-5db2dcfa9d3a" />
   <br><sub>AulaChord marca en rojo las octavas paralelas, con las líneas de conducción de cada voz.</sub>
 </p>
 
@@ -43,7 +43,7 @@ En Windows puede aparecer un aviso azul de SmartScreen al abrir el instalador: h
 - **Toca con un teclado MIDI o con el teclado del computador.**
 
 <p align="center">
-  <img width="420" alt="Diapasón de guitarra sincronizado con el pentagrama" src="https://github.com/user-attachments/assets/67d5c290-6da1-48d3-9705-c024307454e2" />
+  <img width="340" alt="Diapasón de guitarra sincronizado con el pentagrama" src="https://github.com/user-attachments/assets/67d5c290-6da1-48d3-9705-c024307454e2" />
   <br><sub>La guitarra muestra solo posiciones que se pueden tocar, sincronizadas con el pentagrama y el piano.</sub>
 </p>
 
